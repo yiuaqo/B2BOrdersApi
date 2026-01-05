@@ -1,0 +1,6 @@
+@B2BOrdersApi_HostAddress = http://localhost:5136
+
+GET {{B2BOrdersApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
