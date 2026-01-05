@@ -12,7 +12,7 @@ Order management with automatic stock reservatio
 B2B Order bakend app api practise to understand how does ASP .NET Core Web API work. 
 The app uses simple logic and built in pseudo database to show how does it work but can be practical.
 
-**Quick start**
+## Quick start
 ```bash
 git clone https://github.com/yiuaqo/B2BOrdersApi.git
 cd B2BOrdersApi
